@@ -1,0 +1,8 @@
+---
+country: NO
+version: 1.10
+mode: 0755
+port: "8080"
+enabled: yes
+city: "Oslo"
+street: false

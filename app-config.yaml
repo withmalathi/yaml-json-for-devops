@@ -1,0 +1,13 @@
+---
+application: cloud-demo
+environment: development
+region: us-west-2
+
+server:
+  port: 8080
+  protocol: https
+
+features:
+  logging: true
+  monitoring: true
+  debug: false

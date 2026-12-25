@@ -1,0 +1,8 @@
+{
+  "project": "demo-shop",
+  "servers": [
+    {"name": "web-1", "zone": "us-east1-b", "cpu": 2, "tags": ["web", "prod"], "healthy": true},
+    {"name": "web-2", "zone": "us-east1-c", "cpu": 2, "tags": ["web", "prod"], "healthy": false},
+    {"name": "batch-1", "zone": "us-central1-a", "cpu": 8, "tags": ["batch"], "healthy": true}
+  ]
+}

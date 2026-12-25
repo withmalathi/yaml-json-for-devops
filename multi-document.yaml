@@ -1,0 +1,9 @@
+---
+application: cloud-demo
+environment: development
+region: us-west-2
+
+---
+application: cloud-demo
+environment: production
+region: us-east-1

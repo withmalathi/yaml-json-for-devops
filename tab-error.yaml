@@ -1,0 +1,4 @@
+---
+application: cloud-demo
+server:
+		port: 8080

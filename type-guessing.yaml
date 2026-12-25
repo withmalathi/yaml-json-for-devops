@@ -1,0 +1,6 @@
+---
+application: cloud-demo
+enabled: true
+maintenance: false
+account_id: "00123"
+release_date: "2026-12-19"
