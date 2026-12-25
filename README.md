@@ -555,6 +555,8 @@ You can inspect the resources with:
 
 ```bash
 kubectl get deployment cloud-demo
+```
+```bash
 kubectl get service cloud-demo-service
 ```
 
