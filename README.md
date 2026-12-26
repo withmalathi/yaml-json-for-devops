@@ -258,6 +258,14 @@ The script reads `app.yaml` using PyYAML and writes the data into `app.json` usi
 
 # Exercise 5 — Convert JSON into YAML
 
+Now let's do the reverse.
+
+We will read our existing `servers.json` file and create `servers.yaml`.
+
+```bash
+cat servers.json
+```
+
 Open the conversion script:
 
 ```bash
