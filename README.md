@@ -218,6 +218,16 @@ Container image: busybox:1.36
 
 # Exercise 4 — Convert YAML into JSON
 
+First, let's look at the YAML file that we already created.
+
+**Run:**
+
+```bash
+cat app.yaml
+```
+
+We will read this file with PyYAML and write the same data into a new file called `app.json`.
+
 Open the conversion script:
 
 ```bash
